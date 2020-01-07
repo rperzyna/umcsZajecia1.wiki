@@ -29,3 +29,4 @@ Na tym etapie ruszamy do kodowania tego, co wcześniej zaplanowaliśmy. Wykorzys
 * https://learncssgrid.com/ <-- jak szybko zbudować "szkielet" naszej strony
 * Upewnijcie się że macie prawidłowo podpięty plik css - najszybciej, można ustawić w nim kolor tła (bodycolor) - jak się zmieni, jest ok jak nie - kombinujcie :) 
 * tworząc swój grid nadawajcie mu kolory w pliku css - będzie Wam łatwiej połapać się gdzie co jest
+* https://www.lipsum.com/ <-- wypełniacz "losowym tekstem", tak abyście nie musieli kombinować co wpisać w pole opisu
