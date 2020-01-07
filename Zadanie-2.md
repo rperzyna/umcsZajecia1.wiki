@@ -17,6 +17,8 @@ Z czasem dodamy tutaj więcej folderów i plików.
 ### KODOWANIE - HTML/CSS
 Na tym etapie ruszamy do kodowania tego, co wcześniej zaplanowaliśmy. Wykorzystujemy tylko HTML i CSS, prosta strona www.
 
+![](https://github.com/rperzyna/umcsZajecia1/blob/master/grid_finish.PNG)
+
 ### Co trzeba zrobić:
 1. Stworzyć nowe pliki index.html oraz style.css
 2. W pliku index.html zbudować podstawową strukturę strony HTML (head, body, div)
