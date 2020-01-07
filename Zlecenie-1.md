@@ -20,27 +20,5 @@ Zastanówcie się, czy strona będzie czytelna i wygodna - z punktu widzenia uż
 * Mamy zaplanowany układ naszej strony
 * Mamy wybraną kolorystykę strony
 
-
-
 ### Przydatne:
 * https://coolors.co/ <-- przydatne do wyboru kolorów do strony
-
-## Zadanie 2.
-### KODOWANIE - HTML/CSS
-
-Zanim zaczniecie kodować swoje strony www zadbajcie o ich prawidłową strukturę w folderze:
-index.html - główna strona
-style.css - plik ze stylami
-img - folder na zdjęcia
-
-Na tym etapie ruszamy do kodowania tego, co wcześniej zaplanowaliśmy. Wykorzystujemy tylko HTML i CSS, prosta strona www.
-
-Przydatne: 
-
-### Przydatne:
-* https://learncssgrid.com/ <-- jak szybko zbudować "szkielet" naszej strony
-
-
-
-
-Zadanie 3.
