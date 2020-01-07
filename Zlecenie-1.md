@@ -14,6 +14,8 @@ stronie znajdzie się mapa.
 Spróbujcie przez kilka minut wyobrazić sobie jak chcecie aby Wasza strona wyglądała. Narysujcie ją w paincie lub na kartce papieru. 
 Zastanówcie się, czy strona będzie czytelna i wygodna - z punktu widzenia użytkownika. Nie musi to być skomplikowana strona.
 
+![](https://github.com/rperzyna/umcsZajecia1/blob/master/IMG_20200107_195330.jpg)
+
 ### Na koniec tego etapu:
 * Mamy zaplanowany układ naszej strony
 * Mamy wybraną kolorystykę strony
@@ -33,7 +35,10 @@ img - folder na zdjęcia
 
 Na tym etapie ruszamy do kodowania tego, co wcześniej zaplanowaliśmy. Wykorzystujemy tylko HTML i CSS, prosta strona www.
 
+Przydatne: 
+
 ### Przydatne:
+* https://learncssgrid.com/ <-- jak szybko zbudować "szkielet" naszej strony
 
 
 
