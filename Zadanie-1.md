@@ -12,8 +12,9 @@ Zastanówcie się, czy strona będzie czytelna i wygodna - z punktu widzenia uż
 ![](https://github.com/rperzyna/umcsZajecia1/blob/master/IMG_20200107_195330.jpg)
 
 ### Na koniec tego etapu:
-* Mamy zaplanowany układ naszej strony
-* Mamy wybraną kolorystykę strony
+* Wybraliście jakiego produktu będzie dotyczyła Wasza strona
+* Został zaplanowany układ strony
+* Została wybrana kolorystyka strony
 
 ### Przydatne:
 * https://coolors.co/ <-- przydatne do wyboru kolorów do strony
